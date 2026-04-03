@@ -1,0 +1,30 @@
+cat > .gitignore <<'EOF'
+# Node
+**/node_modules/
+**/.next/
+**/dist/
+**/build/
+
+# Python
+**/__pycache__/
+**/.pytest_cache/
+**/.venv/
+**/venv/
+**/*.pyc
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Misc
+coverage/
+EOF

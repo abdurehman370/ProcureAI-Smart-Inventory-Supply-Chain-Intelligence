@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Note: @theme is a Tailwind v4 directive. If your IDE shows a warning, it's a false positive. */
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+@layer base {
+  body {
+    background-color: theme('colors.slate.50');
+    color: theme('colors.slate.900');
+  }
+}
